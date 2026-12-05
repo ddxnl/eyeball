@@ -1,0 +1,13 @@
+base_url = "https://ddxnl.github.io/eyeball"
+title = "eyeball"
+description = "Keeps running Docker containers on fresh images, with optional zero-downtime rollouts."
+generate_feeds = false
+generate_robots_txt = true
+
+[markdown]
+smart_punctuation = true
+insert_anchor_links = "heading"
+
+[markdown.highlighting]
+light_theme = "github-light"
+dark_theme = "github-dark"

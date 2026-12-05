@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block main %}
+<h1 class="chart" aria-label="eyeball: keeps running containers on fresh images, without dropping a request">
+  <span class="row r1" aria-hidden="true">EYE</span>
+  <span class="row r2" aria-hidden="true">BALL</span>
+  <span class="row r3" aria-hidden="true">keeps running containers on fresh images</span>
+  <span class="row r4" aria-hidden="true"><span>without dropping</span><span>a request</span></span>
+</h1>
+<article class="prose">{{ section.content | safe }}</article>
+{% endblock %}

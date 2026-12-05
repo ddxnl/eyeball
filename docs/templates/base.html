@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ config.description }}{% endblock %}">
+  <link rel="preload" href="{{ get_url(path='fonts/next.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ get_url(path='style.css', cachebust=true) }}">
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="{{ get_url(path='/') }}">eyeball</a>
+    <nav>
+      {% set root = get_section(path="_index.md") %}
+      {% for page in root.pages %}
+      <a href="{{ page.permalink }}"{% if current_path == page.path %} aria-current="page"{% endif %}>{{ page.title }}</a>
+      {% endfor %}
+      <a href="https://github.com/ddxnl/eyeball">GitHub</a>
+    </nav>
+  </header>
+  <main>{% block main %}{% endblock %}</main>
+  <footer>
+    <p>eyeball is MIT licensed. <a href="https://github.com/ddxnl/eyeball">Source, issues and releases</a> live on GitHub.</p>
+  </footer>
+</body>
+</html>
