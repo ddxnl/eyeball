@@ -35,11 +35,11 @@ docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
 
 The full documentation is in [`docs/content`](docs/content) and published as a website built from it. It covers configuration, how updates work, zero-downtime updates, services built from source, the deploy webhook for CI, private registries and limitations.
 
-AI coding agents adding eyeball to an application should read [AGENTS.md](AGENTS.md).
+[AGENTS.md](AGENTS.md) has step-by-step setup instructions for AI coding agents: which service to add to `compose.yaml`, which labels each kind of service needs, how to set up the deploy webhook and how to verify the result. Point your agent at it when it adds eyeball to an application.
 
 ## Development
 
-Everything builds in Docker for `linux/amd64`; see [docs/content/development.md](docs/content/development.md).
+Everything builds in Docker for `linux/amd64`; see [docs/content/development.md](docs/content/development.md). [AGENTS.md](AGENTS.md) also holds the conventions for changing eyeball itself, for people and AI coding agents alike.
 
 ```sh
 docker build --platform linux/amd64 --target dev -t eyeball-dev .
